@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://d1x3vo7jy514l"]
+
+[ext_resource type="Script" uid="uid://bn3w53cy05ini" path="res://snake.gd" id="1_gxkgb"]
+[ext_resource type="Texture2D" uid="uid://8ad16tfx42p7" path="res://snek/snaketail.png" id="2_olj5u"]
+[ext_resource type="Texture2D" uid="uid://b1no8wqaao8s4" path="res://snek/snakebody.png" id="3_dw1s1"]
+[ext_resource type="Texture2D" uid="uid://brxnyiiro14kj" path="res://snek/snakehead.png" id="4_ej4wj"]
+
+[sub_resource type="Curve2D" id="Curve2D_olj5u"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 54, -3, 0, 0, 0, 0, 174, 4, 0, 0, 0, 0, 225, 36, 0, 0, 0, 0, 251, 121, 0, 0, 0, 0, 197, 190, 0, 0, 0, 0, 107, 252, 0, 0, 0, 0, 18, 277)
+}
+point_count = 7
+
+[node name="Node2D" type="Node2D" unique_id=720301567]
+script = ExtResource("1_gxkgb")
+
+[node name="Path2D" type="Path2D" parent="." unique_id=1365330909]
+curve = SubResource("Curve2D_olj5u")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=51551141]
+position = Vector2(54, -3)
+rotation = 0.058267303
+loop = false
+
+[node name="Snaketail" type="Sprite2D" parent="Path2D/PathFollow2D" unique_id=2101840519]
+position = Vector2(0.11646824, 1.9966059)
+rotation = 1.4538592
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_olj5u")
+
+[node name="PathFollow2D2" type="PathFollow2D" parent="Path2D" unique_id=398074430]
+position = Vector2(54, -3)
+rotation = 0.058267303
+loop = false
+
+[node name="Snakebody" type="Sprite2D" parent="Path2D/PathFollow2D2" unique_id=463632949]
+position = Vector2(-1.9383774, 1.11478)
+rotation = 1.512529
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_dw1s1")
+
+[node name="PathFollow2D3" type="PathFollow2D" parent="Path2D" unique_id=1746968249]
+position = Vector2(54, -3)
+rotation = 0.058267303
+loop = false
+
+[node name="Snakebody" type="Sprite2D" parent="Path2D/PathFollow2D3" unique_id=1923929328]
+position = Vector2(-1.9383774, 1.11478)
+rotation = 1.512529
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_dw1s1")
+
+[node name="PathFollow2D4" type="PathFollow2D" parent="Path2D" unique_id=237873741]
+position = Vector2(54, -3)
+rotation = 0.058267303
+loop = false
+
+[node name="Snakebody" type="Sprite2D" parent="Path2D/PathFollow2D4" unique_id=881407017]
+position = Vector2(-1.9383774, 1.11478)
+rotation = 1.512529
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_dw1s1")
+
+[node name="PathFollow2D5" type="PathFollow2D" parent="Path2D" unique_id=164370758]
+position = Vector2(54, -3)
+rotation = 0.058267303
+loop = false
+
+[node name="Snakebody" type="Sprite2D" parent="Path2D/PathFollow2D5" unique_id=339747533]
+position = Vector2(-1.9383774, 1.11478)
+rotation = 1.512529
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_dw1s1")
+
+[node name="PathFollow2D6" type="PathFollow2D" parent="Path2D" unique_id=1662460932]
+position = Vector2(54, -3)
+rotation = 0.058267303
+loop = false
+
+[node name="Snakebody" type="Sprite2D" parent="Path2D/PathFollow2D6" unique_id=926910714]
+position = Vector2(-1.9383774, 1.11478)
+rotation = 1.512529
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_dw1s1")
+
+[node name="PathFollow2D7" type="PathFollow2D" parent="Path2D" unique_id=129293652]
+position = Vector2(54, -3)
+rotation = 0.058267303
+loop = false
+
+[node name="Snakebody" type="Sprite2D" parent="Path2D/PathFollow2D7" unique_id=218076731]
+position = Vector2(-1.9383774, 1.11478)
+rotation = 1.512529
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_dw1s1")
+
+[node name="PathFollow2D8" type="PathFollow2D" parent="Path2D" unique_id=1555771489]
+position = Vector2(54, -3)
+rotation = 0.058267303
+loop = false
+
+[node name="Snakehead" type="Sprite2D" parent="Path2D/PathFollow2D8" unique_id=80331870]
+position = Vector2(-3.8146973e-06, -1.9073486e-06)
+rotation = 1.569051
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("4_ej4wj")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1176183846]
+position = Vector2(128, 114)
+scale = Vector2(-0.120000005, 1)

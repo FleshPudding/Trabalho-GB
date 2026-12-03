@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://brhl2bdgx3pde"]
+
+[ext_resource type="Script" uid="uid://bn67rqhaqm36q" path="res://lizard_experiment.gd" id="1_x2gan"]
+
+[sub_resource type="Curve" id="Curve_x2gan"]
+_data = [Vector2(0.019999996, 0.4044944), 0.0, 0.0, 0, 0, Vector2(0.034999996, 0.8089888), 0.0, 0.0, 0, 0, Vector2(0.095, 0.97752815), 0.0, 0.0, 0, 0, Vector2(0.17, 0.7865169), 0.0, 0.0, 0, 0, Vector2(0.19500001, 0.55056185), 0.0, 0.0, 0, 0, Vector2(0.79499996, 0.3370787), 0.0, 0.0, 0, 0, Vector2(1, 0.13483155), 0.0, 0.0, 0, 0]
+point_count = 7
+
+[node name="Node2D" type="Node2D" unique_id=1744530371]
+script = ExtResource("1_x2gan")
+
+[node name="body" type="Line2D" parent="." unique_id=1373927226]
+points = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+width = 30.0
+width_curve = SubResource("Curve_x2gan")
+default_color = Color(0.34028915, 0.77402115, 0.40522206, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2

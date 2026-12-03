@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://csjhf6jw5bwpq"]
+
+[ext_resource type="Script" uid="uid://2kivvpk8fa82" path="res://fish.gd" id="1_xu20i"]
+
+[sub_resource type="Curve" id="Curve_xu20i"]
+_data = [Vector2(0.019999996, 0.7415731), 0.0, 0.0, 0, 0, Vector2(0.325, 1), 0.0, 0.0, 0, 0, Vector2(0.99, 0.06741583), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="Curve" id="Curve_hgn23"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.9699999, 0.11235964), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_6ik3a"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.97, 0.11), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="Node2D" type="Node2D" unique_id=9644142]
+script = ExtResource("1_xu20i")
+
+[node name="body" type="Line2D" parent="." unique_id=1773165626]
+points = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+width = 50.0
+width_curve = SubResource("Curve_xu20i")
+default_color = Color(0.7156013, 0.017391661, 0.363532, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="limb_left" type="Line2D" parent="." unique_id=982857322]
+points = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0)
+width = 40.0
+width_curve = SubResource("Curve_hgn23")
+default_color = Color(0.7137255, 0.015686275, 0.3647059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
+
+[node name="limb_right" type="Line2D" parent="." unique_id=219379237]
+points = PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0)
+width = 40.0
+width_curve = SubResource("Curve_6ik3a")
+default_color = Color(0.7137255, 0.015686275, 0.3647059, 1)
+joint_mode = 2
+begin_cap_mode = 2
+end_cap_mode = 2
